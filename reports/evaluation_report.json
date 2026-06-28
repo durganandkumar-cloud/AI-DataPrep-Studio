@@ -1,0 +1,1 @@
+{"task": "regression", "model": "linear_regression", "mae": 1.2173223798154633, "mse": 2.562224926266279, "rmse": 1.6006951384527532, "r2": 0.051791047157328296, "test_size": 0.2, "train_rows": 4604, "test_rows": 1151}
